@@ -43,21 +43,21 @@ Sorted by sequential read throughput;
 | AmiCDFS | 69 | 256 | 185 | 681 | 439 | 2 733 |
 | AsimCDFS | 273 | 419 | 410 | 288 | 529 | 1 731 |
 
-## ODFileSystem 0.6.0 to 1.0 beta3
+## ODFileSystem 0.6.0 to 1.0 rc1
 
-All 68020 builds, measured the same way:
+All 68020 builds, measured the same way on 2026-11-28:
 
-| Test | 0.6.0 | 1.0 beta1 | 1.0 beta2 | 1.0 beta3 | Change since 0.6.0 |
-|---|--:|--:|--:|--:|--:|
-| Seq read KiB/s | 188 185 | 188 232 | 188 260 | 205 197 | +9.0% |
-| Discovery ent/s | 7 328 | 7 529 | 7 679 | 9 770 | +33.3% |
-| ExAll traversal ent/s | 11 600 | 12 105 | 12 214 | 13 064 | +12.6% |
-| Rand same-off µs | 68 | 68 | 57 | 53 | −22.1% |
-| Rand stride µs | 275 | 274 | 196 | 161 | −41.5% |
-| Rand seeded µs | 215 | 214 | 191 | 153 | −28.8% |
-| Deep lock µs | 319 | 225 | 207 | 137 | −57.1% |
-| Open-from-lock µs | 290 | 211 | 193 | 159 | −45.2% |
-| Small open+read µs | 644 | 416 | 371 | 319 | −50.5% |
+| Test | 0.6.0 | 1.0 beta2 | 1.0 rc1 | Change since 0.6.0 |
+|---|--:|--:|--:|--:|
+| Seq read KiB/s | 187 862 | 188 060 | 208 870 | +11.2% |
+| Discovery ent/s | 7 163 | 7 771 | 9 945 | +38.8% |
+| ExAll traversal ent/s | 11 585 | 12 262 | 12 949 | +11.8% |
+| Rand same-off µs | 71 | 57 | 51 | −28.2% |
+| Rand stride µs | 275 | 196 | 160 | −41.8% |
+| Rand seeded µs | 214 | 192 | 153 | −28.5% |
+| Deep lock µs | 319 | 210 | 137 | −57.1% |
+| Open-from-lock µs | 289 | 194 | 156 | −46.0% |
+| Small open+read µs | 642 | 361 | 296 | −53.9% |
 
 ## What stands out
 
